@@ -1,0 +1,274 @@
+/* ==================================================
+   STORY VIEWER
+================================================== */
+
+.story-viewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .88);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    backdrop-filter: blur(8px);
+}
+
+.story-viewer.ativo {
+    display: flex;
+    animation: fadeStory .35s;
+}
+
+
+/* ======================================== */
+
+@keyframes fadeStory {
+    from {
+        opacity: 0;
+        transform: scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* ======================================== */
+
+.story-container {
+    width: min(430px, 95vw);
+    height: min(760px, 92vh);
+    background: #000;
+    border-radius: 28px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
+}
+
+
+/* ======================================== */
+
+.story-topo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 18px;
+    z-index: 20;
+    background: linear-gradient( rgba(0, 0, 0, .75), rgba(0, 0, 0, .15), transparent);
+}
+
+
+/* ======================================== */
+
+.story-progress {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, .25);
+    border-radius: 50px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+#storyProgress {
+    width: 0;
+    height: 100%;
+    background: white;
+}
+
+#storyProgress.animando {
+    animation: progresso 7s linear;
+}
+
+@keyframes progresso {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+
+/* ======================================== */
+
+.story-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+}
+
+.story-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff7aa8, #ff4f91);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+
+/* ======================================== */
+
+.story-info strong {
+    display: block;
+    font-size: 15px;
+}
+
+.story-info small {
+    opacity: .8;
+}
+
+
+/* ======================================== */
+
+#fecharStory {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* ======================================== */
+
+.story-image {
+    position: absolute;
+    top: 90px;
+    /* abaixo do cabeçalho */
+    left: 0;
+    width: 100%;
+    height: calc(100% - 170px);
+    object-fit: contain;
+    z-index: 1;
+}
+
+
+/* ======================================== */
+
+.story-acoes {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    z-index: 30;
+}
+
+
+/* ======================================== */
+
+.story-acoes button {
+    border: none;
+    border-radius: 30px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .25s;
+}
+
+.story-acoes button:hover {
+    transform: translateY(-2px);
+    background: #ffe4ef;
+}
+
+
+/* ======================================== */
+
+.story-acoes button:first-child {
+    background: #ff5f96;
+    color: white;
+}
+
+.story-acoes button:first-child:hover {
+    background: #ff3e82;
+}
+
+
+/* ======================================== */
+
+@media(max-width:700px) {
+    .story-container {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+}
+
+#storyCurtidas {
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    min-width: 70px;
+    text-align: center;
+}
+
+
+/* =====================================
+   LISTA DE STORIES
+===================================== */
+
+.stories {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 15px 5px;
+    scrollbar-width: none;
+}
+
+.stories::-webkit-scrollbar {
+    display: none;
+}
+
+.story-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+    cursor: pointer;
+}
+
+.story-item span {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    max-width: 80px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.story-item .story-avatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff7aa8, #ff4f91);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border: 3px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+    transition: .25s;
+}
+
+.story-item:hover .story-avatar {
+    transform: scale(1.08);
+}

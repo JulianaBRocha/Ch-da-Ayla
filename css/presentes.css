@@ -1,0 +1,186 @@
+/* ==================================================
+   LISTA DE PRESENTES
+================================================== */
+
+#presentes {
+    margin-top: 50px;
+}
+
+.presentes-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: var(--sombra);
+}
+
+.presentes-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.presentes-card p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* ===================================== */
+
+#listaPresentes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+
+/* ===================================== */
+
+.presente-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #ffe2ec;
+    transition: .30s;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .05);
+}
+
+.presente-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--rosa);
+}
+
+
+/* ===================================== */
+
+.emoji {
+    font-size: 58px;
+    margin-bottom: 18px;
+}
+
+
+/* ===================================== */
+
+.presente-card h3 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    min-height: 48px;
+}
+
+
+/* ===================================== */
+
+.presente-card button {
+    width: 100%;
+}
+
+
+/* ===================================== */
+
+.presente-card.escolhido {
+    border: 3px solid #43b66c;
+}
+
+.presente-card.escolhido::before {
+    content: "✔ Reservado";
+    position: absolute;
+    top: 12px;
+    right: -35px;
+    width: 140px;
+    transform: rotate(40deg);
+    background: #43b66c;
+    color: white;
+    font-size: 12px;
+    padding: 6px;
+}
+
+
+/* ===================================== */
+
+.meu-presente-card {
+    background: #fff6fa;
+    border: 2px solid #ffd6e5;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.meu-presente-card h3 {
+    color: var(--rosa);
+    margin-bottom: 12px;
+}
+
+.meu-presente-card p {
+    color: #666;
+}
+
+.meu-presente-card small {
+    color: #999;
+}
+
+
+/* ===================================== */
+
+#meuPresente {
+    margin-top: 35px;
+}
+
+
+/* ===================================== */
+
+.presente-card button:disabled {
+    background: #43b66c;
+    cursor: default;
+}
+
+
+/* ===================================== */
+
+.presente-card button:hover {
+    transform: none;
+}
+
+
+/* ===================================== */
+
+@media(max-width:700px) {
+    #listaPresentes {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =====================================
+   PRESENTE INDISPONÍVEL
+===================================== */
+
+.presente-card.indisponivel {
+    opacity: .55;
+    filter: grayscale(.35);
+}
+
+.presente-card.indisponivel button {
+    background: #bbb;
+    cursor: not-allowed;
+}
+
+.presente-card.indisponivel button:hover {
+    transform: none;
+    background: #bbb;
+}
+
+.lista-meus-presentes {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+.lista-meus-presentes li {
+    padding: 8px 0;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+}

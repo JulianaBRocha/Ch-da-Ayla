@@ -1,0 +1,110 @@
+/* ==================================================
+   CONTADOR REGRESSIVO
+================================================== */
+
+#contador {
+    margin: 50px auto;
+    text-align: center;
+}
+
+#contador h2 {
+    margin-bottom: 30px;
+    color: var(--rosa);
+    font-size: 34px;
+}
+
+.contador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* ======================================= */
+
+.tempo {
+    width: 140px;
+    background: white;
+    border-radius: 22px;
+    padding: 25px 10px;
+    box-shadow: var(--sombra);
+    transition: .3s;
+}
+
+.tempo:hover {
+    transform: translateY(-6px);
+}
+
+
+/* ======================================= */
+
+.numero {
+    display: block;
+    font-size: 50px;
+    font-weight: bold;
+    color: var(--rosa);
+    margin-bottom: 8px;
+}
+
+.legenda {
+    display: block;
+    font-size: 17px;
+    color: #777;
+    letter-spacing: .5px;
+}
+
+
+/* ======================================= */
+
+.tempo::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 4px;
+    margin: 18px auto 0;
+    border-radius: 20px;
+    background: linear-gradient( 90deg, var(--rosa), #ffc1d7);
+}
+
+
+/* ======================================= */
+
+#contador-final {
+    margin-top: 40px;
+    font-size: 32px;
+    color: var(--rosa);
+    animation: pulsar 1.2s infinite;
+}
+
+
+/* ======================================= */
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.06);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ======================================= */
+
+@media(max-width:700px) {
+    .contador {
+        gap: 14px;
+    }
+    .tempo {
+        width: 120px;
+        padding: 20px;
+    }
+    .numero {
+        font-size: 38px;
+    }
+}

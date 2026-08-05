@@ -1,0 +1,164 @@
+/* ==================================================
+   CONFIRMAÇÃO DE PRESENÇA
+================================================== */
+
+#confirmacao {
+    margin-top: 50px;
+}
+
+.confirmacao-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: var(--sombra);
+}
+
+.confirmacao-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.confirmacao-card p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* ================================ */
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    color: #666;
+    font-weight: 600;
+}
+
+
+/* ================================ */
+
+input[type=text],
+textarea {
+    width: 100%;
+    padding: 16px 20px;
+    border: 2px solid #f3d8e4;
+    border-radius: 15px;
+    font-size: 16px;
+    transition: .30s;
+    background: white;
+}
+
+
+/* ================================ */
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--rosa);
+    box-shadow: 0 0 0 4px rgba(255, 122, 168, .15);
+}
+
+
+/* ================================ */
+
+textarea {
+    resize: none;
+    min-height: 130px;
+}
+
+
+/* ================================ */
+
+input:disabled {
+    background: #fafafa;
+    color: #777;
+}
+
+
+/* ================================ */
+
+.botoes-confirmacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+
+/* ================================ */
+
+#btnConfirmar {
+    min-width: 220px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* ================================ */
+
+#btnTrocarConvidado {
+    background: #888;
+}
+
+#btnTrocarConvidado:hover {
+    background: #666;
+}
+
+
+/* ================================ */
+
+#mensagem {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    background: #fff4f8;
+    border: 2px solid #ffd3e4;
+    color: #d63b73;
+    font-size: 18px;
+    display: none;
+}
+
+
+/* ================================ */
+
+#mensagem.mostrar {
+    display: block;
+    animation: fade .4s;
+}
+
+
+/* ================================ */
+
+.sucesso {
+    background: #f1fff6!important;
+    border-color: #8edca9!important;
+    color: #1b8f47!important;
+}
+
+.erro {
+    background: #fff3f3!important;
+    border-color: #ffb3b3!important;
+    color: #d93232!important;
+}
+
+
+/* ================================ */
+
+@media(max-width:700px) {
+    .confirmacao-card {
+        padding: 25px;
+    }
+    .botoes-confirmacao {
+        flex-direction: column;
+    }
+    #btnConfirmar,
+    #btnTrocarConvidado {
+        width: 100%;
+    }
+}

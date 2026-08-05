@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login Administrativo</title>
+</head>
+
+<body>
+
+    <h2>Painel Administrativo</h2>
+
+    <input type="email" id="email" placeholder="E-mail">
+    <input type="password" id="senha" placeholder="Senha">
+
+    <button onclick="login()">Entrar</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/db.js"></script>
+
+    <script>
+        async function login() {
+
+            const email = document.getElementById("email").value;
+            const senha = document.getElementById("senha").value;
+
+            const {
+                error
+            } = await db.auth.signInWithPassword({
+
+                email: email,
+                password: senha
+
+            });
+
+            if (error) {
+
+                alert(error.message);
+                return;
+
+            }
+
+            location.href = "admin.html";
+
+        }
+    </script>
+
+</body>
+
+</html>

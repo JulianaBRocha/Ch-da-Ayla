@@ -1,0 +1,157 @@
+/* ==================================================
+   TABLETS
+================================================== */
+
+@media (max-width:1024px) {
+    .secao {
+        width: 95%;
+    }
+    header h1 {
+        font-size: 34px;
+    }
+    .contador {
+        gap: 15px;
+    }
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #listaPresentes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width:768px) {
+    header {
+        padding: 30px 20px;
+    }
+    header h1 {
+        font-size: 28px;
+    }
+    header p {
+        font-size: 16px;
+    }
+    .card,
+    .album-card,
+    .confirmacao-card,
+    .presentes-card {
+        padding: 25px;
+    }
+}
+
+
+/* ==================================================
+   CONTADOR
+================================================== */
+
+@media (max-width:768px) {
+    .contador {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .tempo {
+        width: 100%;
+    }
+}
+
+
+/* ==================================================
+   PRESENTES
+================================================== */
+
+@media (max-width:768px) {
+    #listaPresentes {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==================================================
+   ÁLBUM
+================================================== */
+
+@media (max-width:768px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+    .preview-fotos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ==================================================
+   STORIES
+================================================== */
+
+@media (max-width:768px) {
+    .story-container {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+}
+
+
+/* ==================================================
+   FORMULÁRIO
+================================================== */
+
+@media (max-width:768px) {
+    .botoes-confirmacao {
+        flex-direction: column;
+    }
+    #btnConfirmar,
+    #btnTrocarConvidado,
+    #btnEnviarFotos,
+    #btnPostarFotos {
+        width: 100%;
+    }
+}
+
+
+/* ==================================================
+   TABELAS
+================================================== */
+
+@media (max-width:768px) {
+    table {
+        font-size: 14px;
+    }
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+
+/* ==================================================
+   CELULARES PEQUENOS
+================================================== */
+
+@media (max-width:480px) {
+    header h1 {
+        font-size: 24px;
+    }
+    h2 {
+        font-size: 24px;
+    }
+    .numero {
+        font-size: 34px;
+    }
+    .tempo {
+        padding: 15px;
+    }
+    .emoji {
+        font-size: 48px;
+    }
+    .feed-avatar {
+        width: 38px;
+        height: 38px;
+    }
+}

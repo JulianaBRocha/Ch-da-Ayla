@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Painel Administrativo - Chá da Ayla</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+
+    <div id="login" class="login">
+
+        <div class="login-card">
+
+            <h1>🎀 Painel da Ayla</h1>
+
+            <p>Área Administrativa</p>
+
+            <input id="email" type="email" placeholder="Digite seu e-mail">
+
+            <input id="senha" type="password" placeholder="Digite sua senha">
+
+            <button id="btnLogin">
+
+    🔐 Entrar
+
+</button>
+
+            <p id="mensagemLogin"></p>
+
+            <button class="btn-voltar" onclick="location.href='index.html'">
+
+                ↩️ Voltar ao convite
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAINEL -->
+
+    <div id="painel" class="escondido">
+
+        <header>
+
+            <h1>
+
+                👶 Painel Administrativo
+
+            </h1>
+
+            <button id="btnSair">
+
+                Sair
+
+            </button>
+
+        </header>
+
+
+        <!-- CARDS -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <h2>👥</h2>
+
+                <h3 id="totalConfirmados">0</h3>
+
+                <p>Confirmados</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>🎁</h2>
+
+                <h3 id="totalPresentes">0</h3>
+
+                <p>Presentes</p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>📸</h2>
+
+                <h3 id="totalFotos">0</h3>
+
+                <p>Fotos</p>
+
+            </div>
+
+        </section>
+
+
+        <div style="text-align:right;margin:20px;">
+
+            <button id="btnAtualizarAlbum">
+
+                🔄 Atualizar
+
+            </button>
+
+        </div>
+
+
+        <!-- CONFIRMADOS -->
+
+        <section class="tabela">
+
+            <h2>
+
+                👥 Confirmados
+
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nome</th>
+
+                        <th>Recado</th>
+
+                        <th>Data</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="listaConfirmados">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- PRESENTES -->
+
+        <section class="tabela">
+
+            <h2>
+
+                🎁 Presentes Escolhidos
+
+            </h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Convidado</th>
+
+                        <th>Presente</th>
+
+                        <th>Ação</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="listaPresentes">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- ÁLBUM -->
+
+        <section>
+
+            <h2>
+
+                📸 Álbum de Fotos
+
+            </h2>
+
+            <div id="albumAdmin" class="album">
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="js/db.js"></script>
+
+    <script src="js/toast.js"></script>
+
+    <script src="js/admin.js"></script>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <link rel="stylesheet" href="css/admin.css">
+
+</body>
+
+</html>

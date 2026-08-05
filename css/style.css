@@ -1,0 +1,606 @@
+/* ==================================================
+   CHÁ DA AYLA
+   ESTILOS GLOBAIS
+================================================== */
+
+:root {
+    --rosa: #ff7aa8;
+    --rosa-claro: #fff3f8;
+    --rosa-hover: #ff5f96;
+    --rosa-escuro: #e64682;
+    --branco: #ffffff;
+    --texto: #555;
+    --cinza: #888;
+    --borda: #f3d8e4;
+    --sombra: 0 10px 30px rgba(0, 0, 0, .08);
+    --radius: 20px;
+    --transition: .30s;
+}
+
+
+/* =============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    position: relative;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: #555;
+    background: radial-gradient(circle at top left, #ffe4ef 0%, transparent 25%), radial-gradient(circle at bottom right, #ffe9f3 0%, transparent 25%), linear-gradient(180deg, #fffdfd 0%, #fff6fa 50%, #fff1f7 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+
+/* =============================== */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    transition: var(--transition);
+    font-family: inherit;
+}
+
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =============================== */
+
+.escondido {
+    display: none !important;
+}
+
+
+/* =============================== */
+
+header {
+    width: 100%;
+    background: linear-gradient( 135deg, var(--rosa), #ff9fbe);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    box-shadow: var(--sombra);
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+
+/* =============================== */
+
+.secao {
+    width: min(1100px, 92%);
+    margin: 40px auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, .95);
+    border-radius: var(--radius);
+    padding: 30px;
+    box-shadow: var(--sombra);
+}
+
+
+/* =============================== */
+
+h2 {
+    color: var(--rosa);
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: var(--texto);
+}
+
+
+/* =============================== */
+
+button {
+    border: none;
+    border-radius: 14px;
+    padding: 14px 26px;
+    background: var(--rosa);
+    color: white;
+    font-size: 16px;
+}
+
+button:hover {
+    background: var(--rosa-hover);
+    transform: translateY(-2px);
+}
+
+
+/* =============================== */
+
+.btn-secundario {
+    background: #888;
+}
+
+.btn-secundario:hover {
+    background: #666;
+}
+
+
+/* =============================== */
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 35px 0;
+}
+
+
+/* =============================== */
+
+.fade {
+    animation: fade .45s;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* =============================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #f3a9c5;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fff4f8;
+}
+
+
+/* =====================================
+   ABERTURA
+===================================== */
+
+.abertura {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff, #ffeef5);
+    z-index: 9999;
+}
+
+.abertura-card {
+    width: min(650px, 90%);
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: var(--sombra);
+}
+
+.abertura-card h1 {
+    font-size: 42px;
+    color: var(--rosa);
+    margin-bottom: 20px;
+}
+
+.abertura-card p {
+    color: #777;
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+#btnAbrir {
+    font-size: 18px;
+    padding: 18px 40px;
+}
+
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.conteudo {
+    animation: fade .5s;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero {
+    background: linear-gradient(135deg, #fff, #ffeef5);
+    padding: 70px 20px;
+}
+
+.overlay {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 64px;
+    color: var(--rosa);
+    font-family: "Playfair Display", serif;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    margin-top: 10px;
+    font-size: 22px;
+    color: #777;
+}
+
+
+/* =====================================
+   BEBÊ
+===================================== */
+
+.bebe-card {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.bebe-card img {
+    width: 320px;
+    border-radius: 25px;
+    box-shadow: var(--sombra);
+}
+
+
+/* =====================================
+   LOCALIZAÇÃO
+===================================== */
+
+.mapa-card {
+    background: #fff;
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+    text-align: center;
+}
+
+.mapa-card h2 {
+    font-size: 34px;
+    color: #ff6fa8;
+    margin-bottom: 30px;
+}
+
+.mapa-card iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+}
+
+.btn-mapa {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 15px 35px;
+    background: #ff6fa8;
+    color: #fff;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-mapa:hover {
+    background: #ff4c91;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 79, 145, .35);
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.rodape {
+    margin-top: 70px;
+    padding: 50px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, .90);
+    backdrop-filter: blur(8px);
+    border-top: 2px solid #ffd2e3;
+}
+
+.rodape p {
+    font-size: 18px;
+    color: #666;
+    margin: 8px 0;
+}
+
+.rodape strong {
+    color: #ff5f96;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   BOTÃO ADMIN
+===================================== */
+
+.login-icone {
+    position: fixed;
+    right: 25px;
+    bottom: 120px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff7aa8, #ff4f91);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(255, 105, 160, .35);
+    transition: .3s;
+    z-index: 9999;
+}
+
+.login-icone:hover {
+    transform: translateY(-3px) scale(1.05);
+    background: #ff4f91;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("../imagens/coracoes.png");
+    background-repeat: repeat;
+    background-size: 220px;
+    opacity: .05;
+    pointer-events: none;
+    z-index: 0;
+}
+
+main,
+header,
+footer,
+section {
+    position: relative;
+    z-index: 1;
+}
+
+ain,
+header,
+footer,
+section {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =====================================
+   TOAST
+===================================== */
+
+.toast {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    min-width: 320px;
+    max-width: 420px;
+    padding: 18px 22px;
+    border-radius: 14px;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+    opacity: 0;
+    transform: translateX(50px);
+    transition: .35s;
+    z-index: 99999;
+}
+
+.toast.mostrar {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.toast.sucesso {
+    background: #28a745;
+}
+
+.toast.erro {
+    background: #dc3545;
+}
+
+.toast.aviso {
+    background: #ff9800;
+}
+
+.toast.info {
+    background: #2196f3;
+}
+
+
+/* ==========================
+   BOTÃO MÚSICA
+========================== */
+
+.musica-icone {
+    position: fixed;
+    right: 20px;
+    bottom: 95px;
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: #ff6fa3;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+    z-index: 9999;
+    transition: .3s;
+}
+
+.musica-icone i {
+    font-size: 24px;
+}
+
+.musica-icone:hover {
+    transform: scale(1.08);
+    background: #ff4d8d;
+}
+
+.musica-icone.desligada {
+    background: #999;
+}
+
+.login-icone {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    /* fica embaixo */
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 50%;
+    background: #ff6fa3;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+
+/* ==========================================
+   RECADO ESPECIAL
+========================================== */
+
+.card-recado {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: var(--sombra);
+    text-align: center;
+}
+
+.card-recado h2 {
+    color: var(--rosa);
+    margin-bottom: 25px;
+}
+
+.card-recado p {
+    max-width: 760px;
+    margin: 0 auto 18px;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+}
+
+
+/* ==========================================
+   PLAYLIST
+========================================== */
+
+.playlist-card {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 45px;
+    background: linear-gradient(180deg, #ffffff, #fff8fb);
+    border-radius: 28px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .08);
+    text-align: center;
+}
+
+.playlist-card h2 {
+    color: var(--rosa);
+    margin-bottom: 20px;
+    font-size: 34px;
+}
+
+.playlist-texto {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.9;
+    max-width: 760px;
+    margin: 0 auto 18px;
+}
+
+.playlist-destaque {
+    margin: 30px auto;
+    max-width: 700px;
+    background: #f8fff9;
+    border-left: 6px solid #1DB954;
+    border-radius: 15px;
+    padding: 18px 22px;
+    color: #444;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.btn-playlist {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 18px 38px;
+    background: #1DB954;
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.btn-playlist:hover {
+    background: #169b48;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(29, 185, 84, .35);
+}

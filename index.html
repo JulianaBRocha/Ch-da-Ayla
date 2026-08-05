@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chá de Bebê da Ayla</title>
+
+    <!-- Fontes -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/contador.css">
+
+    <link rel="stylesheet" href="css/confirmacao.css">
+
+    <link rel="stylesheet" href="css/presentes.css">
+
+    <link rel="stylesheet" href="css/album.css">
+
+    <link rel="stylesheet" href="css/stories.css">
+
+    <link rel="stylesheet" href="css/feed.css">
+
+    <link rel="stylesheet" href="css/responsivo.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- MÚSICA -->
+    <!-- ===================================== -->
+
+    <audio id="musica" loop>
+
+    <source
+        src="musicas/musica.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+
+    <!-- ===================================== -->
+    <!-- ABERTURA -->
+    <!-- ===================================== -->
+
+    <div id="abertura" class="abertura">
+
+        <div class="abertura-card">
+
+            <h1>
+
+                🌸 Bem-vindo ao Chá da nossa Princesinha 🌸
+
+            </h1>
+
+            <p>
+
+                Estamos muito felizes em compartilhar esse momento tão especial com você.
+
+            </p>
+
+            <button id="btnAbrir">
+
+            ✨ Abrir Convite ✨
+
+        </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ===================================== -->
+    <!-- CONTEÚDO -->
+    <!-- ===================================== -->
+
+    <main id="conteudo" class="conteudo escondido">
+
+
+
+        <!-- ===================================== -->
+        <!-- HERO -->
+        <!-- ===================================== -->
+
+        <section class="hero">
+
+            <div class="overlay">
+
+                <h1 class="titulo">
+
+                    👶 Chá de Bebê da Ayla 👶
+
+                </h1>
+
+                <p class="subtitulo">
+
+                    Está chegando o nosso maior presente!
+
+                </p>
+
+                <!-- CONTADOR -->
+
+                <div id="contador" class="contador">
+
+                    <div class="tempo">
+
+                        <span id="dias" class="numero">0</span>
+
+                        <span class="legenda">Dias</span>
+
+                    </div>
+
+                    <div class="tempo">
+
+                        <span id="horas" class="numero">0</span>
+
+                        <span class="legenda">Horas</span>
+
+                    </div>
+
+                    <div class="tempo">
+
+                        <span id="minutos" class="numero">0</span>
+
+                        <span class="legenda">Minutos</span>
+
+                    </div>
+
+                    <div class="tempo">
+
+                        <span id="segundos" class="numero">0</span>
+
+                        <span class="legenda">Segundos</span>
+
+                    </div>
+
+                </div>
+
+                <!-- FOTO DA AYLA -->
+
+                <div class="bebe-card">
+
+                    <img src="imagens/bebe.png" alt="Ayla">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- INFORMAÇÕES DO EVENTO -->
+        <!-- ===================================== -->
+
+        <section id="confirmacao" class="secao">
+
+            <div class="confirmacao-card">
+
+                <h2>
+
+                    💖 Confirme sua Presença
+
+                </h2>
+
+                <p>
+
+                    Será uma alegria enorme celebrar esse momento com você!
+
+                </p>
+
+                <!-- Nome -->
+
+                <div class="campo">
+
+                    <label for="nome">
+
+                Nome completo
+
+            </label>
+
+                    <input id="nome" type="text" maxlength="80" autocomplete="name" spellcheck="false" placeholder="Digite seu nome e sobrenome">
+
+                </div>
+
+                <!-- Recado -->
+
+                <div class="campo">
+
+                    <label for="recado">
+
+                Deixe um recado (opcional)
+
+            </label>
+
+                    <textarea id="recado" placeholder="Escreva uma mensagem para a Ayla..."></textarea>
+
+                </div>
+
+                <!-- Botões -->
+
+                <div class="botoes-confirmacao">
+
+                    <button id="btnConfirmar">
+
+                💖 Confirmar Presença
+
+            </button>
+
+                    <button id="btnTrocarConvidado" class="btn-secundario escondido">
+
+                👤 Trocar Convidado
+
+            </button>
+
+                </div>
+
+                <!-- Mensagem -->
+
+                <div id="mensagem"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================== -->
+        <!-- RECADO ESPECIAL -->
+        <!-- ===================================== -->
+
+        <section class="secao">
+
+            <div class="card-recado">
+
+                <h2>
+
+                    💌 Um recadinho especial
+
+                </h2>
+
+                <p>
+
+                    <strong>
+
+                Sejam muito bem-vindos à lista de chá de bebê da Ayla! 🤍
+
+            </strong>
+
+                </p>
+
+                <p>
+
+                    Estamos muito felizes em compartilhar esse momento tão especial com vocês. A chegada da nossa pequena Ayla está sendo preparada com muito amor, e cada gesto de carinho fará parte dessa nova e inesquecível etapa.
+
+                </p>
+
+                <p>
+
+                    Como sugestão, seria muito especial se, ao escolher um presente, ele pudesse ser acompanhado de <strong>um pacote de fraldas e um mimo para a Ayla</strong>. Fiquem à vontade para escolher o que fizer mais sentido para vocês.
+
+                </p>
+
+                <p>
+
+                    Agradecemos, de coração, por todo o carinho e por fazerem parte desse momento tão importante em nossas vidas. 💕
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- PLAYLIST DA FESTA -->
+        <!-- ===================================== -->
+
+        <section class="secao">
+
+            <div class="playlist-card">
+
+                <h2>
+                    🎵 Monte a Playlist da Festa
+                </h2>
+
+                <p class="playlist-texto">
+
+                    A música deixa qualquer momento ainda mais especial, e queremos que
+                    <strong>você faça parte dessa lembrança!</strong>
+
+                </p>
+
+                <p class="playlist-texto">
+
+                    Criamos uma playlist colaborativa no Spotify para que todos os convidados possam adicionar suas músicas favoritas. Assim, nossa festa terá uma trilha sonora escolhida por quem realmente faz parte desse momento tão importante. 💖
+
+                </p>
+
+                <div class="playlist-destaque">
+
+                    🎧 Escolha quantas músicas quiser e ajude a criar uma playlist cheia de alegria, carinho e boas lembranças para celebrar a chegada da Ayla!
+
+                </div>
+
+                <a href="https://open.spotify.com/playlist/6rNicX29Ug53KEiYD4JnDX?si=e1af957c37154832&pt=0e33c36fbdbdd4bfa06d8c879ac5133f" target="_blank" class="btn-playlist">
+
+            🎵 Adicionar músicas no Spotify
+
+        </a>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- LISTA DE PRESENTES -->
+        <!-- ===================================== -->
+
+        <section id="presentes" class="secao">
+
+            <div class="presentes-card">
+
+                <h2>
+                    🎁 Lista de Presentes
+                </h2>
+
+                <p>
+
+                    Escolha um presente para a nossa princesa Ayla. Depois da escolha ele ficará reservado em seu nome. 💖
+
+                </p>
+
+                <!-- Meu presente -->
+
+                <div id="meuPresente" class="escondido">
+
+                    <div id="presenteEscolhido">
+
+                    </div>
+
+                </div>
+
+                <!-- Lista -->
+
+                <div id="listaPresentes">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- ÁLBUM COLABORATIVO -->
+        <!-- ===================================== -->
+
+        <section id="album" class="secao">
+
+            <div class="album-card">
+
+                <h2>
+
+                    📸 Álbum da Ayla
+
+                </h2>
+
+                <p class="texto-album">
+
+                    Queremos guardar cada sorriso, abraço e momento especial desse dia.
+
+                </p>
+
+                <p class="texto-album destaque">
+
+                    Compartilhe suas fotos para criar um álbum cheio de lembranças. 💖
+
+                </p>
+
+                <button id="btnEnviarFotos">
+
+            📷 Escolher Fotos
+
+        </button>
+
+                <input type="file" id="inputFotos" accept="image/*" multiple hidden>
+
+                <div id="previewFotos" class="preview-fotos">
+
+                </div>
+
+                <button id="btnPostarFotos" class="escondido">
+
+            🚀 Postar Fotos
+
+        </button>
+
+                <hr>
+
+                <div class="titulo-recolhivel" onclick="toggleStories()">
+
+                    <h3 class="titulo-feed">
+
+                        📱 Stories
+
+                    </h3>
+
+                    <span id="iconeStories">▼</span>
+
+                </div>
+
+                <div id="conteudoStories">
+
+                    <div id="stories" class="stories">
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="titulo-recolhivel" onclick="toggleAlbum()">
+
+                    <h3 class="titulo-feed">
+
+                        🖼️ Álbum de Fotos
+
+                    </h3>
+
+                    <span id="iconeAlbum">▼</span>
+
+                </div>
+
+                <div id="conteudoAlbum">
+
+                    <div id="galeria" class="galeria">
+
+                    </div>
+
+                    <div id="semFotos" class="sem-fotos">
+
+                        <div class="sem-fotos-icone">
+
+                            📸
+
+                        </div>
+
+                        <h3>
+
+                            Ainda não há fotos
+
+                        </h3>
+
+                        <p>
+
+                            Seja o primeiro convidado a registrar esse momento especial.
+
+                        </p>
+
+                        <button id="btnPrimeiraFoto">
+
+            📷 Publicar a primeira foto
+
+        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- LOCALIZAÇÃO -->
+        <!-- ===================================== -->
+
+        <section class="secao">
+
+            <div class="mapa-card">
+
+                <h2>📍 Localização do Chá</h2>
+
+                <p>
+
+                    Esperamos você para celebrar esse momento tão especial conosco.
+
+                </p>
+
+                <iframe src="https://www.google.com/maps?q=Rua+Juno+251+Pavuna+RJ&output=embed" loading="lazy" allowfullscreen>
+
+        </iframe>
+
+                <a class="btn-mapa" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua+Juno+251+Pavuna+RJ">
+
+            📍 Abrir no Google Maps
+
+        </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================== -->
+        <!-- RODAPÉ -->
+        <!-- ===================================== -->
+
+        <footer class="rodape">
+
+            <p>
+
+                💖 Aguardamos você para celebrar esse momento tão especial conosco! 💖
+
+            </p>
+
+            <p>
+
+                Com carinho,
+
+                <strong>Família da Ayla</strong> 🌸
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <button id="btnMusica" class="musica-icone">
+
+    <i id="iconeMusica" class="fa-solid fa-music"></i>
+
+</button>
+
+    <!-- ===================================== -->
+    <!-- LOGIN ADMIN -->
+    <!-- ===================================== -->
+
+    <button type="button" class="login-icone" title="Painel Administrativo" onclick="window.location.href='admin.html'">
+
+    🔐
+
+</button>
+
+    <!-- ===================================== -->
+    <!-- VISUALIZADOR DE STORIES -->
+    <!-- ===================================== -->
+
+    <div id="storyViewer" class="story-viewer">
+
+        <div class="story-container">
+
+            <div class="story-topo">
+
+                <div class="story-progress">
+
+                    <div id="storyProgress"></div>
+
+                </div>
+
+                <div class="story-info">
+
+                    <div class="story-avatar">
+
+                        <span id="storyIniciais">JB</span>
+
+                    </div>
+
+                    <div>
+
+                        <strong id="storyNome"></strong>
+
+                        <small id="storyData"></small>
+
+                    </div>
+
+                </div>
+
+                <button id="fecharStory">
+
+                ✕
+
+            </button>
+
+            </div>
+
+            <img id="storyImage" class="story-image">
+
+            <div class="story-acoes">
+
+                <button id="btnCurtirStory">
+
+                ❤️ Curtir
+
+            </button>
+
+                <span id="storyCurtidas">
+
+                ❤️ 0
+
+            </span>
+
+                <button id="btnBaixarStory">
+
+                ⬇️ Baixar
+
+            </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- SUPABASE -->
+    <!-- ===================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- ===================================== -->
+    <!-- JAVASCRIPT -->
+    <!-- ===================================== -->
+
+    <script src="js/db.js"></script>
+
+    <script src="js/toast.js"></script>
+
+    <script src="js/contador.js"></script>
+
+    <script src="js/confirmacao.js"></script>
+
+    <script src="js/presentes.js"></script>
+
+    <script src="js/album.js"></script>
+
+    <script src="js/stories.js"></script>
+
+    <script src="js/curtidas.js"></script>
+
+    <script src="js/app.js"></script>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"></div>
+
+</body>
+
+</html>

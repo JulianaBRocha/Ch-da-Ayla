@@ -1,0 +1,327 @@
+/* ==================================================
+   PAINEL ADMINISTRATIVO - CHÁ DA AYLA
+================================================== */
+
+:root {
+    --rosa: #ff7aa8;
+    --rosa-hover: #ff5f96;
+    --rosa-claro: #fff5fa;
+    --verde: #35b66b;
+    --vermelho: #ef4444;
+    --cinza: #666;
+    --borda: #f1d6e2;
+    --sombra: 0 10px 25px rgba(0, 0, 0, .08);
+    --radius: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #fff8fb;
+    color: #555;
+}
+
+.escondido {
+    display: none!important;
+}
+
+
+/* =====================================
+   LOGIN
+===================================== */
+
+.login {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fff, #ffeef5);
+}
+
+.login-card {
+    width: 380px;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: var(--sombra);
+    text-align: center;
+}
+
+.login-card h1 {
+    color: var(--rosa);
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 2px solid var(--borda);
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+.login-card input:focus {
+    outline: none;
+    border-color: var(--rosa);
+}
+
+.login-card button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: var(--rosa);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.login-card button:hover {
+    background: var(--rosa-hover);
+}
+
+.btn-voltar {
+    margin-top: 15px;
+    background: #888!important;
+}
+
+.btn-voltar:hover {
+    background: #666!important;
+}
+
+#mensagemLogin {
+    color: red;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    box-shadow: var(--sombra);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: var(--rosa);
+}
+
+header button {
+    background: var(--rosa);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   CARDS
+===================================== */
+
+.cards {
+    width: 95%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: var(--sombra);
+}
+
+.card h2 {
+    font-size: 40px;
+}
+
+.card h3 {
+    color: var(--rosa);
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+
+/* =====================================
+   BOTÃO ATUALIZAR
+===================================== */
+
+.album-info {
+    width: 95%;
+    margin: 30px auto 0;
+    text-align: right;
+}
+
+#btnAtualizarAlbum {
+    background: var(--rosa);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   TABELAS
+===================================== */
+
+.tabela {
+    width: 95%;
+    margin: 30px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: var(--sombra);
+}
+
+.tabela h2 {
+    color: var(--rosa);
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #fff1f6;
+    color: var(--rosa);
+    text-align: left;
+}
+
+th,
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #fafafa;
+}
+
+
+/* =====================================
+   BOTÕES DAS TABELAS
+===================================== */
+
+.btn-liberar {
+    background: var(--verde);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-liberar:hover {
+    background: #25995a;
+}
+
+.btn-excluir {
+    background: var(--vermelho);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-excluir:hover {
+    background: #dc2626;
+}
+
+
+/* =====================================
+   ÁLBUM
+===================================== */
+
+.album {
+    width: 95%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.foto-admin {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+.foto-admin img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.foto-admin p {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.foto-admin button {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    background: var(--vermelho);
+    color: white;
+    cursor: pointer;
+}
+
+.foto-admin button:hover {
+    background: #dc2626;
+}
+
+
+/* =====================================
+   RESPONSIVO
+===================================== */
+
+@media(max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .tabela {
+        overflow: auto;
+    }
+    .album {
+        grid-template-columns: 1fr;
+    }
+    .login-card {
+        width: 92%;
+    }
+}

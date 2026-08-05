@@ -1,0 +1,212 @@
+/* ==================================================
+   FEED DAS FOTOS
+================================================== */
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* ===================================== */
+
+.feed-card {
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    transition: .30s;
+}
+
+.feed-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ===================================== */
+
+.feed-topo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+}
+
+.feed-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff8ab4;
+}
+
+.feed-usuario {
+    flex: 1;
+}
+
+.feed-usuario strong {
+    display: block;
+    color: #444;
+}
+
+.feed-usuario small {
+    color: #999;
+}
+
+
+/* ===================================== */
+
+.feed-imagem {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+
+/* ===================================== */
+
+.feed-rodape {
+    padding: 18px;
+}
+
+
+/* ===================================== */
+
+.feed-acoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+
+/* ===================================== */
+
+.botaoCurtir {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #ff5d8f;
+    padding: 0;
+    transition: .25s;
+}
+
+.botaoCurtir:hover {
+    transform: scale(1.25);
+}
+
+
+/* ===================================== */
+
+.botaoCurtir.curtido {
+    animation: pulsarCoracao .35s;
+}
+
+@keyframes pulsarCoracao {
+    0% {
+        transform: scale(.7);
+    }
+    60% {
+        transform: scale(1.35);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* ===================================== */
+
+.totalCurtidas {
+    font-weight: bold;
+    color: #444;
+}
+
+
+/* ===================================== */
+
+.feed-descricao {
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* ===================================== */
+
+.feed-descricao strong {
+    color: #444;
+}
+
+
+/* ===================================== */
+
+.feed-data {
+    margin-top: 10px;
+    color: #999;
+    font-size: 13px;
+}
+
+
+/* ===================================== */
+
+.novaFoto {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #ff5d8f;
+    color: white;
+    padding: 16px 22px;
+    border-radius: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .20);
+    animation: subir .4s;
+    z-index: 999;
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(80px);
+        opacity: 0;
+    }
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}
+
+
+/* ===================================== */
+
+.loadingFeed {
+    text-align: center;
+    color: #999;
+    padding: 40px;
+}
+
+
+/* ===================================== */
+
+.feed-vazio {
+    padding: 50px;
+    text-align: center;
+    color: #888;
+}
+
+.feed-vazio h3 {
+    color: #ff7aa8;
+    margin-bottom: 12px;
+}
+
+
+/* ===================================== */
+
+@media(max-width:700px) {
+    .feed-topo {
+        padding: 15px;
+    }
+    .feed-avatar {
+        width: 42px;
+        height: 42px;
+    }
+}

@@ -1,0 +1,371 @@
+/* ==================================================
+   ÁLBUM COLABORATIVO
+================================================== */
+
+#album {
+    margin-top: 50px;
+}
+
+.album-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: var(--sombra);
+}
+
+.album-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.texto-album {
+    text-align: center;
+    color: #777;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.texto-album.destaque {
+    color: var(--rosa);
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   BOTÃO ENVIAR
+========================================== */
+
+#btnEnviarFotos {
+    display: block;
+    margin: 35px auto 20px;
+    min-width: 260px;
+    font-size: 17px;
+}
+
+
+/* ==========================================
+   PREVIEW
+========================================== */
+
+.preview-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.preview-item {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: var(--sombra);
+}
+
+
+/* ==========================================
+   BOTÃO POSTAR
+========================================== */
+
+#btnPostarFotos {
+    display: block;
+    margin: 30px auto;
+    min-width: 240px;
+}
+
+
+/* ==========================================
+   GALERIA
+========================================== */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+
+/* ==========================================
+   FOTO
+========================================== */
+
+.foto-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    transition: .30s;
+}
+
+.foto-card:hover {
+    transform: translateY(-6px);
+}
+
+
+/* ==========================================
+   IMAGEM
+========================================== */
+
+.foto-card>.foto-album {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ==========================================
+   INFO
+========================================== */
+
+.foto-info {
+    padding: 18px;
+}
+
+.foto-info strong {
+    color: #444;
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+.foto-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* ==========================================
+   CURTIDAS
+========================================== */
+
+.curtidas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--rosa);
+    font-weight: bold;
+}
+
+.curtidas button {
+    background: none;
+    border: none;
+    color: var(--rosa);
+    padding: 0;
+    font-size: 24px;
+}
+
+
+/* ==========================================
+   BADGE NOVA FOTO
+========================================== */
+
+.badge-nova {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #ff3d6f;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   SEM FOTOS
+========================================== */
+
+.sem-fotos {
+    text-align: center;
+    color: #888;
+    padding: 40px;
+}
+
+
+/* ==========================================
+   LOADING
+========================================== */
+
+.loading {
+    text-align: center;
+    color: #999;
+    margin-top: 25px;
+}
+
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media(max-width:700px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ==========================================
+   TOPO DA FOTO
+========================================== */
+
+.foto-topo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: #fff;
+}
+
+.foto-topo .avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.foto-topo strong {
+    display: block;
+    color: #444;
+    font-size: 15px;
+}
+
+.foto-topo small {
+    display: block;
+    color: #888;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+
+/* ==========================================
+   IMAGEM
+========================================== */
+
+.foto-album {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+.foto-rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #f2f2f2;
+}
+
+
+/* ==========================================
+   BOTÕES
+========================================== */
+
+.btn-curtir,
+.btn-story {
+    border: none;
+    background: #fff4f8;
+    color: #ff5f96;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-curtir:hover,
+.btn-story:hover {
+    background: #ff5f96;
+    color: #fff;
+}
+
+
+/* ================================
+   AVATAR COM INICIAIS
+================================ */
+
+.foto-topo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    background: #fff;
+}
+
+.avatar-iniciais {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff7aa8, #ff4f91);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.foto-autor {
+    display: flex;
+    flex-direction: column;
+}
+
+.foto-autor strong {
+    color: #444;
+    font-size: 15px;
+}
+
+.foto-autor small {
+    color: #888;
+    margin-top: 3px;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   TÍTULOS RECOLHÍVEIS
+===================================== */
+
+.titulo-recolhivel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 15px 20px;
+    margin: 15px 0;
+    background: #fff6fa;
+    border-radius: 16px;
+    border: 1px solid #ffd9e8;
+    transition: .3s;
+}
+
+.titulo-recolhivel:hover {
+    background: #ffeaf3;
+}
+
+.titulo-recolhivel h3 {
+    margin: 0;
+    color: #ff5f96;
+}
+
+.titulo-recolhivel span {
+    font-size: 20px;
+    color: #ff5f96;
+    font-weight: bold;
+}
